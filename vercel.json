@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/home_troy_s_what_up_dog/code.html" },
+    { "source": "/Home.html", "destination": "/home_troy_s_what_up_dog/code.html" },
+    { "source": "/home/Home.html", "destination": "/home_troy_s_what_up_dog/code.html" },
+    { "source": "/About.html", "destination": "/meet_the_groomers_troy_s_what_up_dog/code.html" },
+    { "source": "/about/About.html", "destination": "/meet_the_groomers_troy_s_what_up_dog/code.html" },
+    { "source": "/Services.html", "destination": "/services_pricing_troy_s_what_up_dog/code.html" },
+    { "source": "/services/Services.html", "destination": "/services_pricing_troy_s_what_up_dog/code.html" },
+    { "source": "/Contact.html", "destination": "/contact_troy_s_what_up_dog/code.html" },
+    { "source": "/contact/Contact.html", "destination": "/contact_troy_s_what_up_dog/code.html" },
+    { "source": "/images/:path*", "destination": "/home_troy_s_what_up_dog/images/:path*" },
+    { "source": "/home/images/:path*", "destination": "/home_troy_s_what_up_dog/images/:path*" },
+    { "source": "/about/images/:path*", "destination": "/meet_the_groomers_troy_s_what_up_dog/images/:path*" }
+  ]
+}
